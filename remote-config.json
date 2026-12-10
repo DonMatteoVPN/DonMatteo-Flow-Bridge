@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "configVersion": "2.2.0-r1",
+  "latestCoreVersion": "2.2.0",
+  "releaseNotes": "Добавлена система OTA-обновления правил и промо-блоков без переустановки архива, кнопка проверки обновлений и бейдж NEW.",
+  "downloadUrl": "https://github.com/DonMatteoVPN/DonMatteo-Flow-Bridge/releases/latest/download/DonMatteo-Flow-Bridge-Chrome.zip",
+  "releasePageUrl": "https://github.com/DonMatteoVPN/DonMatteo-Flow-Bridge/releases/latest",
+  "protocol": {
+    "wizNamespace": "WIZ_global_data",
+    "wizAccessKey": "awbSEf",
+    "batchRouteMarker": "batchexecute",
+    "availabilityRoutes": [
+      "fetchToolAvailability",
+      "checkAppAvailability",
+      "trpc/general."
+    ],
+    "stateOverrides": {
+      "availabilityState": "AVAILABLE"
+    },
+    "flagAllowList": [
+      "isCountrySupported",
+      "is_country_supported",
+      "isAgeSupported",
+      "is_age_supported"
+    ],
+    "rpcRules": [
+      {
+        "id": "cPZSdc",
+        "mode": "padAndSet",
+        "minLength": 32,
+        "indices": {
+          "30": 1,
+          "31": 1
+        }
+      },
+      {
+        "id": "KV2T2d",
+        "mode": "setIndex",
+        "index": 0,
+        "value": 1
+      },
+      {
+        "id": "rThb8d",
+        "mode": "setIndex",
+        "index": 0,
+        "value": 1
+      },
+      {
+        "id": "cO7JOb",
+        "mode": "setIndex",
+        "index": 0,
+        "value": 1
+      },
+      {
+        "id": "md9xJf",
+        "mode": "setIndex",
+        "index": 0,
+        "value": 1
+      }
+    ]
+  },
+  "promo": {
+    "shop": {
+      "title": "DonMatteo Shop",
+      "badge": "Магазин",
+      "description": "Лицензии на автоустановщики под оригинальные сборки Remnawave, VPN-ноды, Telegram-бота, веб-кабинет и форки: полная автоустановка и настройка серверов под продакшен.",
+      "url": "https://reshala-app-portal.ru/",
+      "domain": "reshala-app-portal.ru"
+    },
+    "ecosystem": {
+      "title": "Профиль экосистемы",
+      "badge": "GitHub",
+      "description": "Автоустановщики, Go-агенты (Panel · Node · Bot), мониторинг и релизы.",
+      "url": "https://github.com/DonMatteoVPN",
+      "domain": "github.com/DonMatteoVPN"
+    }
+  }
+}

@@ -5,11 +5,15 @@
 }
 
 body {
-  width: 354px;
+  width: 360px;
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   background: #090714;
   color: #f4f1ff;
   overflow: hidden;
+}
+
+.dm-hidden {
+  display: none !important;
 }
 
 .dm-shell {
@@ -37,7 +41,7 @@ body {
   align-items: center;
   gap: 12px;
   margin-top: 3px;
-  margin-bottom: 13px;
+  margin-bottom: 12px;
 }
 
 .dm-logo {
@@ -81,12 +85,70 @@ body {
   color: #e9d5ff;
 }
 
+/* --- Core Update Alert Card --- */
+.dm-update-card {
+  background: linear-gradient(135deg, rgba(255, 107, 0, 0.22), rgba(147, 51, 234, 0.22));
+  border: 1px solid rgba(255, 152, 56, 0.65);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.dm-update-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.dm-update-badge {
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.7px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: #ff6b00;
+  color: #ffffff;
+}
+
+.dm-update-title {
+  font-size: 12px;
+  font-weight: 800;
+  color: #fff3e0;
+}
+
+.dm-update-notes {
+  font-size: 11px;
+  line-height: 1.38;
+  color: #e4d8ff;
+  margin-bottom: 8px;
+}
+
+.dm-update-cta {
+  width: 100%;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 9px;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #0b0816;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff9c3b 0%, #38bdf8 100%);
+  transition: filter 0.14s ease, transform 0.14s ease;
+}
+
+.dm-update-cta:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+/* --- Status Card --- */
 .dm-status-card {
   background: rgba(20, 16, 40, 0.86);
   border: 1px solid rgba(255, 148, 56, 0.24);
   border-radius: 13px;
   padding: 12px;
-  margin-bottom: 14px;
+  margin-bottom: 13px;
 }
 
 .dm-status-row {
@@ -115,7 +177,7 @@ body {
 .dm-status-pill {
   font-size: 9.5px;
   font-weight: 700;
-  letter-spacing: 0.4px;
+  letter-spacing: 0.3px;
   padding: 2px 7px;
   border-radius: 999px;
   background: rgba(46, 229, 157, 0.14);
@@ -127,20 +189,26 @@ body {
   font-size: 11.5px;
   line-height: 1.42;
   color: #b8b0d8;
-  margin-bottom: 11px;
+  margin-bottom: 10px;
 }
 
 .dm-status-desc strong {
   color: #ffb25c;
 }
 
+.dm-action-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
 .dm-cta {
-  width: 100%;
+  flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 7px;
-  padding: 9px 14px;
+  padding: 9px 12px;
   border: none;
   border-radius: 10px;
   font-size: 12.5px;
@@ -165,6 +233,58 @@ body {
 .dm-btn-arrow {
   width: 15px;
   height: 15px;
+}
+
+.dm-ota-btn {
+  width: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  background: rgba(168, 85, 247, 0.16);
+  color: #e9d5ff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.dm-ota-btn:hover {
+  background: rgba(168, 85, 247, 0.3);
+  border-color: rgba(192, 132, 252, 0.85);
+}
+
+.dm-ota-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.dm-sync-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.dm-ota-btn.dm-spinning .dm-sync-icon {
+  animation: dmSpin 0.85s linear infinite;
+}
+
+@keyframes dmSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.dm-ota-line {
+  margin-top: 8px;
+  font-size: 10.5px;
+  color: #9e94c4;
+  text-align: center;
+}
+
+.dm-ota-line.dm-ota-ok {
+  color: #7ef7c5;
+}
+
+.dm-ota-line.dm-ota-err {
+  color: #fda4af;
 }
 
 /* --- Built-in Ecosystem Promo Section --- */
@@ -206,7 +326,7 @@ body {
   text-decoration: none;
   color: inherit;
   overflow: hidden;
-  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .dm-promo-shop {
@@ -251,14 +371,12 @@ body {
   background: linear-gradient(135deg, rgba(255, 138, 43, 0.28), rgba(255, 184, 48, 0.14));
   border: 1px solid rgba(255, 158, 66, 0.5);
   color: #ffb65c;
-  box-shadow: 0 0 12px rgba(255, 138, 43, 0.22);
 }
 
 .dm-icon-gh {
   background: linear-gradient(135deg, rgba(168, 85, 247, 0.28), rgba(56, 189, 248, 0.16));
   border: 1px solid rgba(192, 132, 252, 0.5);
   color: #d8b4fe;
-  box-shadow: 0 0 12px rgba(168, 85, 247, 0.22);
 }
 
 .dm-promo-body {
@@ -278,7 +396,6 @@ body {
   font-size: 12.5px;
   font-weight: 800;
   color: #ffffff;
-  letter-spacing: 0.1px;
 }
 
 .dm-badge {
@@ -326,7 +443,7 @@ body {
 }
 
 .dm-footer {
-  margin-top: 13px;
+  margin-top: 12px;
   padding-top: 9px;
   border-top: 1px solid rgba(255, 255, 255, 0.07);
   display: flex;
