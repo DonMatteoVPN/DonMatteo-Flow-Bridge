@@ -8,7 +8,7 @@
 
 [![Version](https://img.shields.io/badge/Версия-2.1.0-ff8a2b?style=for-the-badge)](https://github.com/DonMatteoVPN/DonMatteo-Flow-Bridge/releases/latest)
 [![Platform](https://img.shields.io/badge/Браузеры-Chrome%20%7C%20Edge%20%7C%20Brave%20%7C%20Opera-a855f7?style=for-the-badge)](#способ-2--расширение-для-браузера-chrome--edge--brave--opera)
-[![Shop](https://img.shields.io/badge/DonMatteo_Shop-Лицензии_и_CDN-ff6b00?style=for-the-badge)](https://reshala-app-portal.ru/)
+[![Shop](https://img.shields.io/badge/DonMatteo_Shop-Лицензии_на_Автоустановщики-ff6b00?style=for-the-badge)](https://reshala-app-portal.ru/)
 [![Ecosystem](https://img.shields.io/badge/GitHub-Профиль_Экосистемы-38bdf8?style=for-the-badge)](https://github.com/DonMatteoVPN)
 
 </div>
@@ -52,7 +52,7 @@
 2. Распакуйте скачанный архив в любую удобную папку на компьютере (не удаляйте эту папку после установки).
 3. В адресной строке браузера откройте `chrome://extensions/` *(для Edge: `edge://extensions/`, для Opera: `opera://extensions/`)*.
 4. В правом верхнем углу включите переключатель **«Режим разработчика»** (*Developer mode*).
-5. Нажмите **«Загрузить распакованное расширение»** (*Load unpacked*) и выберите в распакованной папке **chrome-extension**.
+5. Нажмите **«Загрузить распакованное расширение»** (*Load unpacked*) и выберите распакованную папку.
 6. Перейдите на **[flow.google.com](https://flow.google.com/)** — модуль уже активен.
 
 ---
@@ -61,7 +61,7 @@
 
 | Ресурс | Что внутри | Ссылка |
 | --- | --- | --- |
-| **DonMatteo Shop** | Лицензии на панель Remnawave, VPN-ноды, Telegram-бота, веб-кабинет и CDN Яндекс + техподдержка | [**reshala-app-portal.ru ↗**](https://reshala-app-portal.ru/) |
+| **DonMatteo Shop** | Лицензии на автоустановщики под оригинальные сборки Remnawave, VPN-ноды, Telegram-бота, веб-кабинет и форки: наши разработки для полной автоматической установки и настройки серверов под продакшен | [**reshala-app-portal.ru ↗**](https://reshala-app-portal.ru/) |
 | **Профиль экосистемы на GitHub** | Автоустановщики под оригинальные сборки и форки, независимые Go-агенты (Panel · Node · Bot), мониторинг и релизы | [**github.com/DonMatteoVPN ↗**](https://github.com/DonMatteoVPN) |
 
 ---

@@ -1180,7 +1180,7 @@
       const vw = this.hostWindow.innerWidth;
       const vh = this.hostWindow.innerHeight;
       const panelW = Math.min(356, vw - 24);
-      const panelH = this.panelEl.offsetHeight || 395;
+      const panelH = this.panelEl.offsetHeight || 425;
       const gap = 12;
 
       const anchor = this.currentCoords || { x: vw - 66, y: vh - 66 };
@@ -1426,7 +1426,7 @@
           badgeClass: 'dm-badge-hot',
           title: 'DonMatteo Shop',
           badge: 'Магазин',
-          description: 'Лицензии Remnawave, VPN-ноды, Telegram-бот, веб-кабинет и CDN Яндекс.',
+          description: 'Лицензии на автоустановщики под оригинальные сборки Remnawave, VPN-ноды, Telegram-бота, веб-кабинет и форки: полная автоустановка и настройка серверов под продакшен.',
           url: BRAND_META.shopUrl,
           domain: BRAND_META.shopDomain,
           iconSvg: this.svgEl(
