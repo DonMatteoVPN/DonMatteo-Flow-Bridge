@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DonMatteo Eco System — Flow Bridge</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="dm-shell">
+    <div class="dm-prism-bar"></div>
+
+    <header class="dm-header">
+      <img src="../assets/icons/dm-flow-128.png" alt="DonMatteo Flow Bridge" class="dm-logo" />
+      <div class="dm-brand">
+        <span class="dm-eco-tag">DONMATTEO ECO SYSTEM</span>
+        <h1 class="dm-title">Flow Bridge</h1>
+      </div>
+      <span class="dm-version">v2.1</span>
+    </header>
+
+    <section class="dm-status-card">
+      <div class="dm-status-row">
+        <span class="dm-pulse"></span>
+        <span class="dm-status-label">Готов к работе</span>
+        <span class="dm-status-pill">Auto-Start</span>
+      </div>
+      <p class="dm-status-desc">
+        Доступ к <strong>flow.google.com</strong> включается автоматически — без ручных настроек.
+      </p>
+      <button id="openFlowBtn" class="dm-cta" type="button" data-url="https://flow.google.com/">
+        <span>Открыть Google Flow</span>
+        <svg class="dm-btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </section>
+
+    <section class="dm-promo-section" aria-label="Проекты DonMatteo Eco System">
+      <div class="dm-section-head">
+        <span class="dm-section-title">Экосистема DonMatteo</span>
+        <span class="dm-section-line"></span>
+      </div>
+
+      <a class="dm-promo-card dm-promo-shop" href="https://reshala-app-portal.ru/" data-url="https://reshala-app-portal.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="dm-promo-icon dm-icon-shop" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M6 7h12l-1 12H7L6 7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M9.5 11.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="dm-promo-body">
+          <div class="dm-promo-top">
+            <span class="dm-promo-name">DonMatteo Shop</span>
+            <span class="dm-badge dm-badge-hot">Магазин</span>
+          </div>
+          <p class="dm-promo-desc">
+            Лицензии Remnawave, VPN-ноды, Telegram-бот, веб-кабинет и CDN Яндекс.
+          </p>
+          <span class="dm-promo-url">reshala-app-portal.ru ↗</span>
+        </div>
+      </a>
+
+      <a class="dm-promo-card dm-promo-gh" href="https://github.com/DonMatteoVPN" data-url="https://github.com/DonMatteoVPN" target="_blank" rel="noopener noreferrer">
+        <div class="dm-promo-icon dm-icon-gh" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.475 2 2 6.588 2 12.253c0 4.53 2.863 8.374 6.838 9.73.5.095.687-.222.687-.494 0-.244-.012-1.053-.012-1.91-2.513.475-3.163-.628-3.363-1.203-.112-.294-.6-1.203-1.025-1.445-.35-.193-.85-.669-.012-.681.787-.013 1.35.744 1.537 1.052.9 1.55 2.338 1.115 2.913.846.087-.668.35-1.115.637-1.371-2.225-.257-4.55-1.142-4.55-5.067 0-1.115.388-2.037 1.025-2.755-.1-.256-.45-1.307.1-2.716 0 0 .837-.27 2.75 1.051A9.38 9.38 0 0 1 12 6.844c.85.004 1.705.118 2.504.346 1.909-1.334 2.746-1.051 2.746-1.051.55 1.409.2 2.46.1 2.716.637.718 1.025 1.627 1.025 2.755 0 3.938-2.337 4.81-4.562 5.067.362.32.675.936.675 1.896 0 1.372-.013 2.474-.013 2.82 0 .272.188.59.688.494C19.138 20.627 22 16.77 22 12.253 22 6.588 17.525 2 12 2Z"/>
+          </svg>
+        </div>
+        <div class="dm-promo-body">
+          <div class="dm-promo-top">
+            <span class="dm-promo-name">Профиль экосистемы</span>
+            <span class="dm-badge dm-badge-eco">GitHub</span>
+          </div>
+          <p class="dm-promo-desc">
+            Автоустановщики, Go-агенты (Panel · Node · Bot), мониторинг и релизы.
+          </p>
+          <span class="dm-promo-url">github.com/DonMatteoVPN ↗</span>
+        </div>
+      </a>
+    </section>
+
+    <footer class="dm-footer">
+      <span class="dm-footer-brand">DonMatteo Eco System</span>
+      <span class="dm-footer-dot">•</span>
+      <a href="https://github.com/DonMatteoVPN/DonMatteo-Flow-Bridge" data-url="https://github.com/DonMatteoVPN/DonMatteo-Flow-Bridge" target="_blank" rel="noopener noreferrer">
+        Репозиторий Flow Bridge
+      </a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

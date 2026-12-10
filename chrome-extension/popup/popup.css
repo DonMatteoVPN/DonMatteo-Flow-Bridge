@@ -1,0 +1,357 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 354px;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #090714;
+  color: #f4f1ff;
+  overflow: hidden;
+}
+
+.dm-shell {
+  position: relative;
+  padding: 16px;
+  background:
+    radial-gradient(circle at 10% 6%, rgba(255, 136, 40, 0.22), transparent 48%),
+    radial-gradient(circle at 92% 94%, rgba(147, 51, 234, 0.28), transparent 52%),
+    radial-gradient(circle at 88% 22%, rgba(56, 189, 248, 0.12), transparent 40%),
+    #090714;
+  border: 1px solid rgba(255, 148, 56, 0.28);
+}
+
+.dm-prism-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #ff7b1c, #ffb830, #2ee59d, #38bdf8, #a855f7);
+}
+
+.dm-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 3px;
+  margin-bottom: 13px;
+}
+
+.dm-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 152, 56, 0.55);
+  box-shadow: 0 0 18px rgba(255, 130, 36, 0.32);
+  flex-shrink: 0;
+}
+
+.dm-brand {
+  flex: 1;
+  min-width: 0;
+}
+
+.dm-eco-tag {
+  display: block;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #ff9c3b;
+}
+
+.dm-title {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  background: linear-gradient(90deg, #ffffff 10%, #ffd59e 60%, #c084fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dm-version {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(168, 85, 247, 0.2);
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  color: #e9d5ff;
+}
+
+.dm-status-card {
+  background: rgba(20, 16, 40, 0.86);
+  border: 1px solid rgba(255, 148, 56, 0.24);
+  border-radius: 13px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.dm-status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.dm-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2ee59d;
+  box-shadow: 0 0 10px #2ee59d;
+  flex-shrink: 0;
+}
+
+.dm-status-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #e2fff3;
+  flex: 1;
+}
+
+.dm-status-pill {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(46, 229, 157, 0.14);
+  border: 1px solid rgba(46, 229, 157, 0.35);
+  color: #7ef7c5;
+}
+
+.dm-status-desc {
+  font-size: 11.5px;
+  line-height: 1.42;
+  color: #b8b0d8;
+  margin-bottom: 11px;
+}
+
+.dm-status-desc strong {
+  color: #ffb25c;
+}
+
+.dm-cta {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #0b0816;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff8a2b 0%, #ffb547 52%, #38bdf8 100%);
+  box-shadow: 0 4px 16px rgba(255, 138, 43, 0.34);
+  transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease;
+}
+
+.dm-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+  box-shadow: 0 6px 20px rgba(255, 138, 43, 0.45);
+}
+
+.dm-cta:active {
+  transform: translateY(0);
+}
+
+.dm-btn-arrow {
+  width: 15px;
+  height: 15px;
+}
+
+/* --- Built-in Ecosystem Promo Section --- */
+.dm-promo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.dm-section-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 1px;
+}
+
+.dm-section-title {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #a99fd0;
+  white-space: nowrap;
+}
+
+.dm-section-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 148, 56, 0.42), rgba(168, 85, 247, 0.15), transparent);
+}
+
+.dm-promo-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 11px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+}
+
+.dm-promo-shop {
+  background: linear-gradient(135deg, rgba(255, 126, 28, 0.16) 0%, rgba(24, 17, 46, 0.92) 68%);
+  border: 1px solid rgba(255, 148, 56, 0.38);
+}
+
+.dm-promo-shop:hover {
+  transform: translateY(-1.5px);
+  border-color: rgba(255, 176, 76, 0.8);
+  box-shadow: 0 6px 20px rgba(255, 132, 34, 0.24);
+}
+
+.dm-promo-gh {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.18) 0%, rgba(18, 22, 48, 0.92) 68%);
+  border: 1px solid rgba(168, 85, 247, 0.38);
+}
+
+.dm-promo-gh:hover {
+  transform: translateY(-1.5px);
+  border-color: rgba(192, 132, 252, 0.82);
+  box-shadow: 0 6px 20px rgba(147, 51, 234, 0.26);
+}
+
+.dm-promo-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.dm-promo-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.dm-icon-shop {
+  background: linear-gradient(135deg, rgba(255, 138, 43, 0.28), rgba(255, 184, 48, 0.14));
+  border: 1px solid rgba(255, 158, 66, 0.5);
+  color: #ffb65c;
+  box-shadow: 0 0 12px rgba(255, 138, 43, 0.22);
+}
+
+.dm-icon-gh {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.28), rgba(56, 189, 248, 0.16));
+  border: 1px solid rgba(192, 132, 252, 0.5);
+  color: #d8b4fe;
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.22);
+}
+
+.dm-promo-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.dm-promo-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.dm-promo-name {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.1px;
+}
+
+.dm-badge {
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.dm-badge-hot {
+  background: rgba(255, 138, 43, 0.24);
+  border: 1px solid rgba(255, 158, 66, 0.55);
+  color: #ffc57a;
+}
+
+.dm-badge-eco {
+  background: rgba(56, 189, 248, 0.18);
+  border: 1px solid rgba(168, 85, 247, 0.5);
+  color: #c4b5fd;
+}
+
+.dm-promo-desc {
+  font-size: 11px;
+  line-height: 1.38;
+  color: #bdb5db;
+  margin-bottom: 5px;
+}
+
+.dm-promo-url {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.dm-promo-shop .dm-promo-url {
+  color: #ffab4c;
+}
+
+.dm-promo-gh .dm-promo-url {
+  color: #7dd3fc;
+}
+
+.dm-footer {
+  margin-top: 13px;
+  padding-top: 9px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 10px;
+  color: #7e75a3;
+}
+
+.dm-footer-brand {
+  font-weight: 600;
+  color: #9a90c2;
+}
+
+.dm-footer-dot {
+  opacity: 0.5;
+}
+
+.dm-footer a {
+  color: #8f84b8;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.dm-footer a:hover {
+  color: #ffb25c;
+}
